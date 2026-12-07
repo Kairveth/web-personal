@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Salesforce Developer Freelance y Consultor Técnico | Pedro Romero</title>
-  <meta name="description" content="Senior Salesforce Developer freelance y consultor técnico: Apex, LWC y Flow, integraciones API REST con ERP y pasarelas de pago, y auditorías Salesforce. Remoto en España e híbrido en Tarragona." />
+  <title>Senior Salesforce Developer y Consultor Técnico | Pedro Romero</title>
+  <meta name="description" content="Senior Salesforce Developer y consultor técnico: integraciones API REST, Apex, LWC y Flow. Abierto a contrato laboral y proyectos freelance. Remoto en España e híbrido en Tarragona." />
   <meta name="theme-color" content="#f4f5f7" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_ES" />
-  <meta property="og:title" content="Salesforce Developer Freelance y Consultor Técnico | Pedro Romero" />
-  <meta property="og:description" content="Desarrollo Salesforce, integraciones entre sistemas, auditorías técnicas y soporte. Freelance híbrido en Tarragona y remoto en España." />
+  <meta property="og:title" content="Senior Salesforce Developer y Consultor Técnico | Pedro Romero" />
+  <meta property="og:description" content="Desarrollo Salesforce, integraciones entre sistemas, auditorías técnicas y soporte. Contrato laboral y proyectos freelance. Remoto en España e híbrido en Tarragona." />
   <meta property="og:url" content="https://www.pedroralvarez.com/" />
   <meta property="og:image" content="https://www.pedroralvarez.com/og.png" />
   <meta property="og:image:width" content="1200" />
@@ -43,7 +43,7 @@
       <a href="#casos">Casos reales</a>
       <a href="#portfolio">Proyectos</a>
       <a href="#sobre-mi">Sobre mí</a>
-      <a class="nav-cta" href="/contacto/">Contactar</a>
+      <a class="nav-cta" href="#contacto">Contactar</a>
     </nav>
   </div>
 </header>
@@ -54,17 +54,17 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="hero-kicker">Salesforce · Apex y LWC · Integraciones</p>
-      <h1>Salesforce Developer freelance. <span class="voz">De la integración a producción.</span></h1>
+      <h1>Senior Salesforce Developer <span class="voz">y consultor técnico.</span></h1>
       <div class="hero-intro">
         <img class="hero-photo" src="assets/foto.jpg" alt="Pedro Romero Álvarez" width="720" height="900" />
-        <p class="lead">Soy Pedro, desarrollador Salesforce y consultor técnico especializado en integraciones. Ayudo a empresas y consultoras que necesitan reforzar su equipo, conectar Salesforce con otros sistemas o resolver un problema técnico. Trabajo con Apex, LWC y Flow, y procuro que cada entrega quede probada y sea fácil de mantener.</p>
+        <p class="lead">Soy Pedro. Conecto Salesforce con ERP, portales y otros sistemas, y desarrollo con Apex, LWC y Flow. Me gusta dejar cada entrega probada y fácil de mantener por el equipo.</p>
       </div>
       <div class="actions hero-actions">
-        <a class="btn btn-primary" href="/contacto/#desarrollo">Contactar para un proyecto</a>
-        <a class="btn btn-quiet" href="assets/cv-pedro-romero-alvarez.pdf" download>Descargar CV</a>
+        <a class="btn btn-primary" href="assets/cv-pedro-romero-alvarez.pdf" download>Descargar CV</a>
+        <a class="btn btn-quiet" href="#casos">Ver casos técnicos</a>
       </div>
-      <p class="hero-links">¿Quieres conocer cómo trabajo? <a href="#casos">Ver casos reales</a> · <a href="#servicios">Explorar servicios</a></p>
-      <p class="disponibilidad">Freelance prioritario · Híbrido en Tarragona y el Tarragonès · Remoto en toda España</p>
+      <p class="hero-links"><a href="#contacto">Contactar</a> · <a href="#servicios">Explorar servicios</a></p>
+      <p class="disponibilidad">Abierto a contrato laboral y proyectos freelance · Remoto en España e híbrido en Tarragona y el Tarragonès</p>
       <ul class="hero-credentials" aria-label="Experiencia y credenciales">
         <li><strong>Desde 2019</strong><span>Experiencia Salesforce</span></li>
         <li><strong>8 certificaciones</strong><span>Platform Developer II y Integration Architect</span></li>
@@ -167,7 +167,17 @@
       <a class="section-link" href="#portfolio">Ver proyectos técnicos <span aria-hidden="true">→</span></a>
     </div>
 
-    <div class="proj">
+    <p class="section-intro"><a href="#caso-drupal">Drupal y Service Cloud</a> · <a href="#caso-consentimientos">Consentimientos con LWC y OTP</a> · <a href="#caso-cobros">Cobros de admisiones</a></p>
+
+    <div class="proj" id="caso-drupal">
+      <div class="proj-head">
+        <h3>Un portal Drupal conectado con Service Cloud</h3>
+        <p>Integré un portal Drupal con Salesforce Service Cloud mediante API REST y OAuth 2.0. También participé en la puesta en marcha del chat web, WhatsApp y Omni-Channel.</p>
+        <p><a href="/integraciones-salesforce/">Ver más ejemplos de integración</a></p>
+      </div>
+    </div>
+
+    <div class="proj" id="caso-cobros">
       <div class="proj-head">
         <h3>Cobros de admisiones con una pasarela de pago</h3>
         <p>En un proyecto de admisiones, los cobros se gestionaban a mano. Construí una integración para que Salesforce generara el enlace de pago, lo enviara por correo y recibiera la confirmación por webhook. Con esa respuesta, se actualiza el estado de la admisión.</p>
@@ -265,7 +275,7 @@
           </details>
         </div>
       </article>
-      <article class="case">
+      <article class="case" id="caso-consentimientos">
         <p class="case-tag">RGPD · LWC · API REST</p>
         <div>
           <h4>Firma de consentimientos con código de un solo uso (OTP)</h4>
@@ -321,13 +331,12 @@
           <li><span class="k">pantalla</span><span>cine de acción y anime</span></li>
           <li><span class="k">de fondo</span><span>música mientras programo</span></li>
           <li><span class="k">compañía</span><span>Odin, mi perro, y sus paseos</span></li>
-          <li><span class="k">construyo</span><span>conciliación de pagos en Salesforce</span></li>
         </ul>
       </figure>
     </div>
     <div class="about-text">
       <h2 class="about-lead voz">Me gustan los problemas que no se resuelven a la primera. En Salesforce no me faltan.</h2>
-      <p>Trabajo con Salesforce desde 2019. He desarrollado componentes LWC, lógica Apex, automatizaciones y procesos Batch, sobre todo en proyectos donde Salesforce tiene que comunicarse con otros sistemas. Ahora quiero dar más espacio a colaboraciones freelance.</p>
+      <p>Trabajo con Salesforce desde 2019. He desarrollado componentes LWC, lógica Apex, automatizaciones y procesos Batch, sobre todo en proyectos donde Salesforce tiene que comunicarse con otros sistemas. Me interesa tanto incorporarme a un equipo con contrato laboral como colaborar por proyecto.</p>
       <p>Me gusta entender primero el problema, no empezar a programar por inercia: quién va a usarlo, qué ocurre cuando falla y cómo sabremos que está resuelto. Con eso claro, busco una solución que funcione y que otro desarrollador pueda seguir sin perderse.</p>
       <div class="experiencia">
         <h3>Experiencia por sector</h3>
@@ -384,18 +393,18 @@
         <p class="stack">Apex REST · Trigger · Queueable · Named Credentials · LWC</p>
         <p class="links"><a href="https://github.com/Kairveth/sf-candidaturas-api" rel="noopener noreferrer">Código</a><a href="caso/">Caso técnico</a><a href="caso/auditoria-candidaturas/">Auditoría</a></p>
       </article>
-      <article class="project" data-cat="Salesforce">
-        <p class="project-state">En construcción</p>
-        <h3>Conciliación de pagos en Salesforce</h3>
-        <p>Un proyecto para comparar los cobros de una pasarela con facturas del ERP y movimientos bancarios. Si hay diferencias, debe abrir una incidencia. El modelo de datos, los permisos y el plan de pruebas están preparados; el desarrollo sigue en curso.</p>
-        <p class="stack">Modelo de datos · Permission Sets · Custom Metadata</p>
-      </article>
       <article class="project" data-cat="Web">
         <p class="project-state is-live">Publicado</p>
         <h3>Esta web</h3>
         <p>Esta web la he hecho con HTML, CSS y JavaScript, sin frameworks. La simulación de integraciones también es propia. He cuidado el rendimiento, la accesibilidad y la seguridad sin añadir dependencias innecesarias.</p>
         <p class="stack">HTML · CSS · JavaScript · View Transitions · CSP</p>
         <p class="links"><a href="https://github.com/Kairveth/web-personal" rel="noopener noreferrer">Código</a></p>
+      </article>
+      <article class="project" data-cat="Salesforce">
+        <p class="project-state">En pausa</p>
+        <h3>Conciliación de pagos en Salesforce</h3>
+        <p>Un proyecto para comparar los cobros de una pasarela con facturas del ERP y movimientos bancarios. Si hay diferencias, debe abrir una incidencia. El diseño, los permisos y el plan de pruebas están preparados.</p>
+        <p class="stack">Modelo de datos · Permission Sets · Custom Metadata</p>
       </article>
     </div>
   </div>
@@ -414,13 +423,13 @@
 
 <section id="contacto" class="block invert contact">
   <div class="wrap">
-    <h2 class="say">¿Tienes un proyecto entre manos? Hablemos.</h2>
-    <p class="contact-intro">Cuéntame en qué punto estás y qué necesitas. Puedo reforzar un equipo Salesforce, hacer una auditoría o encargarme de un desarrollo concreto.</p>
+    <h2 class="say">¿Buscas incorporar a alguien o sacar adelante un proyecto?</h2>
+    <p class="contact-intro">Si buscas incorporar a alguien a tu equipo Salesforce, cuéntame qué necesita el puesto. Si tienes un proyecto, dime qué quieres resolver.</p>
     <div class="contact-chooser" aria-label="Tipo de consulta">
       <a href="mailto:pedro@pedroralvarez.com?subject=Proyecto%20Salesforce%20freelance">Desarrollo Salesforce <span aria-hidden="true">↗</span></a>
       <a href="mailto:pedro@pedroralvarez.com?subject=Auditor%C3%ADa%20t%C3%A9cnica%20Salesforce">Auditoría técnica <span aria-hidden="true">↗</span></a>
       <a href="mailto:pedro@pedroralvarez.com?subject=Proyecto%20de%20p%C3%A1gina%20web">Página web <span aria-hidden="true">↗</span></a>
-      <a href="mailto:pedro@pedroralvarez.com?subject=Oportunidad%20Salesforce%20-%20Recruitment">Soy recruiter o Tech Lead <span aria-hidden="true">↗</span></a>
+      <a href="mailto:pedro@pedroralvarez.com?subject=Oportunidad%20Salesforce%20-%20Recruitment">Oportunidad laboral Salesforce <span aria-hidden="true">↗</span></a>
     </div>
     <a class="contact-mail" href="mailto:pedro@pedroralvarez.com">pedro@pedroralvarez.com</a>
     <div class="actions">
@@ -428,12 +437,13 @@
       <button class="btn btn-quiet" type="button" id="copiar" data-mail="pedro@pedroralvarez.com">Copiar correo</button>
       <a class="btn btn-quiet" href="https://www.linkedin.com/in/pedro-romero-alvarez-329b035a/" rel="noopener noreferrer">LinkedIn</a>
     </div>
+    <p><a href="/contacto/">Ver opciones para pedir una propuesta</a></p>
     <ol class="steps">
       <li>Empezamos con una conversación breve para entender qué necesitas.</li>
       <li>Te explico cómo lo abordaría y qué información falta para dar un presupuesto.</li>
       <li>Si encaja, te preparo una propuesta con alcance, plazo y presupuesto.</li>
     </ol>
-    <p class="contact-note">Freelance prioritario · Híbrido en Tarragona y el Tarragonès · Remoto en toda España · Reuniones en español y comunicación técnica escrita en inglés · Presupuesto según alcance.</p>
+    <p class="contact-note">Abierto a contrato laboral y proyectos freelance · Remoto en España e híbrido en Tarragona y el Tarragonès · Reuniones en español y comunicación técnica escrita en inglés · Presupuesto según alcance.</p>
   </div>
 </section>
 
