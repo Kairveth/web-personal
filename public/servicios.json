@@ -44,6 +44,13 @@
       "requestUrl": "https://www.pedroralvarez.com/contacto/#auditoria"
     },
     {
+      "id": "soporte-salesforce",
+      "name": "Soporte y mantenimiento Salesforce",
+      "description": "Diagnóstico y corrección de incidencias en integraciones, automatizaciones y permisos. Apoyo puntual o bolsa de horas, con alcance acordado.",
+      "url": "https://www.pedroralvarez.com/soporte-salesforce/",
+      "requestUrl": "https://www.pedroralvarez.com/contacto/#soporte"
+    },
+    {
       "id": "paginas-web",
       "name": "Desarrollo de páginas web",
       "description": "Diseño y desarrollo web para negocios y profesionales.",
