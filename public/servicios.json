@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "provider": {
+    "name": "Pedro Romero Álvarez",
+    "url": "https://www.pedroralvarez.com/",
+    "professionalEmail": "pedro@pedroralvarez.com",
+    "serviceArea": "España (remoto); Tarragona y el Tarragonès (híbrido)",
+    "meetingLanguage": "es"
+  },
+  "request": {
+    "kind": "quote_request",
+    "pageUrl": "https://www.pedroralvarez.com/contacto/",
+    "channel": "email",
+    "requiresSenderConfirmation": true,
+    "pricing": "Presupuesto según alcance",
+    "createsBooking": false,
+    "createsContract": false,
+    "acceptsPayment": false
+  },
+  "meeting": {
+    "kind": "introductory_call",
+    "url": "https://cal.com/pedro-romero-alvarez/30min"
+  },
+  "services": [
+    {
+      "id": "desarrollo-salesforce",
+      "name": "Desarrollo Salesforce",
+      "description": "Desarrollo con Apex, LWC y Flow, o apoyo técnico a equipos con un proyecto en marcha.",
+      "url": "https://www.pedroralvarez.com/salesforce-freelance/",
+      "requestUrl": "https://www.pedroralvarez.com/contacto/#desarrollo"
+    },
+    {
+      "id": "integraciones-salesforce",
+      "name": "Integraciones Salesforce",
+      "description": "Diseño, desarrollo o revisión de conexiones entre Salesforce y otros sistemas.",
+      "url": "https://www.pedroralvarez.com/integraciones-salesforce/",
+      "requestUrl": "https://www.pedroralvarez.com/contacto/#integraciones"
+    },
+    {
+      "id": "auditoria-salesforce",
+      "name": "Auditoría técnica Salesforce",
+      "description": "Revisión de código, automatizaciones, integraciones y permisos, con prioridades de mejora.",
+      "url": "https://www.pedroralvarez.com/auditoria-salesforce/",
+      "requestUrl": "https://www.pedroralvarez.com/contacto/#auditoria"
+    },
+    {
+      "id": "paginas-web",
+      "name": "Desarrollo de páginas web",
+      "description": "Diseño y desarrollo web para negocios y profesionales.",
+      "url": "https://www.pedroralvarez.com/paginas-web/",
+      "requestUrl": "https://www.pedroralvarez.com/contacto/#web"
+    }
+  ]
+}
