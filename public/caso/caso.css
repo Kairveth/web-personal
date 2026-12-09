@@ -33,3 +33,7 @@
 .caso .hallazgo .meta { font: .8125rem var(--mono); color: var(--graphite); }
 .caso .tabla-wrap { overflow-x: auto; }
 .caso footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: .875rem; color: var(--graphite); }
+
+/* Vídeo de la demo: ancho fluido y proporción estable antes de reproducirse. */
+.caso .demo-video { margin: 24px 0 32px; }
+.caso .demo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--paper-tint); border: 1px solid var(--rule); border-radius: 8px; }
