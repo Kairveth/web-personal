@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diseño de conciliación de pagos en Salesforce | Pedro Romero</title>
+  <meta name="description" content="Caso de diseño con datos ficticios: conciliación entre facturas, cobros y abonos bancarios en Salesforce, con reglas, permisos y pruebas previstas." />
+  <link rel="canonical" href="https://www.pedroralvarez.com/caso/conciliacion-pagos-salesforce/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:title" content="Diseño de conciliación de pagos en Salesforce | Pedro Romero" />
+  <meta property="og:description" content="Qué hacer con un cobro duplicado, un abono tardío y un descuadre. Proyecto personal en pausa." />
+  <meta property="og:url" content="https://www.pedroralvarez.com/caso/conciliacion-pagos-salesforce/" />
+  <meta property="og:image" content="https://www.pedroralvarez.com/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/caso/caso.css" />
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<main id="main" class="wrap caso service-page" tabindex="-1">
+  <a class="caso-back" href="/#portfolio">← Volver a proyectos</a>
+  <p class="eyebrow">Proyecto personal · Caso de diseño · En pausa</p>
+  <h1>Conciliación de pagos en Salesforce</h1>
+  <p class="lead">El objetivo es saber qué facturas cuadran, qué cobros siguen pendientes de abono y qué diferencias requieren revisión. Los ejemplos son ficticios. El repositorio ya contiene el modelo de datos, reglas configurables y conjuntos de permisos; esta ficha no presenta una demo funcional.</p>
+
+  <section>
+    <h2>Qué dato aporta cada sistema</h2>
+    <ul>
+      <li><strong>ERP:</strong> las facturas y sus importes.</li>
+      <li><strong>Pasarela:</strong> los cobros y las liquidaciones.</li>
+      <li><strong>Banco:</strong> los abonos que realmente entraron en cuenta.</li>
+      <li><strong>Salesforce:</strong> el resultado del cuadre y las incidencias, sin reescribir los datos de origen.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Qué debe demostrar el primer recorrido</h2>
+    <ol>
+      <li><div><h3>Un aviso repetido</h3><p>Dos avisos con la misma referencia deben producir un único cobro de una factura ficticia de 100 €.</p></div></li>
+      <li><div><h3>Un abono tardío</h3><p>El cobro debe quedar pendiente de abono hasta que llegue el movimiento bancario y el importe cuadre.</p></div></li>
+      <li><div><h3>Una diferencia</h3><p>Un movimiento que no cuadra debe aparecer como incidencia para revisión, sin marcar la factura como conciliada.</p></div></li>
+    </ol>
+    <p>También está previsto probar qué sucede si el fichero de facturas no llega a tiempo: no se da el cuadre por hecho y la importación posterior no debe crear duplicados. Este proyecto no escribe asientos en un ERP.</p>
+  </section>
+
+  <section>
+    <h2>Diseño y pruebas previstas</h2>
+    <p>El motor Apex y el panel LWC quedan pendientes para la demo. El plan describe qué se probará, no resultados de pruebas ejecutadas.</p>
+    <ul>
+      <li><a href="https://github.com/Kairveth/sf-conciliacionpagos-api" rel="noopener noreferrer">Ver el repositorio</a></li>
+      <li><a href="https://github.com/Kairveth/sf-conciliacionpagos-api/blob/main/docs/03-modelo-datos.md" rel="noopener noreferrer">Modelo de datos</a></li>
+      <li><a href="https://github.com/Kairveth/sf-conciliacionpagos-api/blob/main/docs/06-plan-pruebas-despliegue.md" rel="noopener noreferrer">Plan de pruebas</a></li>
+    </ul>
+  </section>
+
+  <footer><a href="/">Pedro Romero Álvarez</a> · <a href="/contacto/">Contacto profesional</a></footer>
+</main>
+</body>
+</html>
