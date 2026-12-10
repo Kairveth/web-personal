@@ -9,9 +9,10 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
   Cross-Origin-Opener-Policy: same-origin
 
-# El diagrama SVG lleva estilos propios y se muestra como imagen: sin CSP para que se pinte igual en todos los navegadores.
-/assets/*.svg
+# Solo el diagrama necesita CSS incrustado; su CSP sigue bloqueando scripts y recursos externos.
+/assets/diagrama-candidaturas.svg
   ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
 # Web Analytics (inyección automática Cloudflare): permitir su beacon JS y enviar los datos a /cdn-cgi/rum en este mismo origen.
 # Mantener los demás recursos bloqueados; no se habilitan scripts en línea ni conexiones a terceros.
