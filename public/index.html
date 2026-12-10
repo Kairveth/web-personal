@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Senior Salesforce Developer y Consultor Técnico | Pedro Romero</title>
   <meta name="description" content="Senior Salesforce Developer y consultor técnico: integraciones API REST, Apex, LWC y Flow. Abierto a contrato laboral y proyectos freelance. Remoto en España e híbrido en Tarragona." />
-  <meta name="theme-color" content="#f4f5f7" />
+  <meta name="theme-color" content="#f8f6f0" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_ES" />
@@ -25,6 +25,7 @@
   <link rel="preload" href="assets/fonts/newsreader-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin />
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="editorial.css" />
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -50,26 +51,72 @@
 
 <main id="main" tabindex="-1">
 
-<section id="inicio" class="hero">
-  <div class="wrap hero-grid">
+<section id="inicio" class="hero hero-editorial" aria-labelledby="hero-title">
+  <div class="wrap editorial-grid">
     <div class="hero-copy">
-      <p class="hero-kicker">Salesforce · Apex y LWC · Integraciones</p>
-      <h1>Senior Salesforce Developer <span class="voz">y consultor técnico.</span></h1>
-      <div class="hero-intro">
-        <img class="hero-photo" src="assets/foto.jpg" alt="Pedro Romero Álvarez" width="720" height="900" />
-        <p class="lead">Soy Pedro. Conecto Salesforce con ERP, portales y otros sistemas, y desarrollo con Apex, LWC y Flow. Me gusta dejar cada entrega probada y fácil de mantener por el equipo.</p>
+      <p class="editorial-kicker">Senior Salesforce Developer <span aria-hidden="true">/</span> Consultor técnico</p>
+      <h1 id="hero-title">Integraciones Salesforce <span class="voz">que funcionan.</span></h1>
+      <p class="lead editorial-lead">Soy Pedro Romero. Conecto Salesforce con ERP, portales y plataformas de pago. Desarrollo con Apex, LWC y Flow para que el equipo pueda mantener cada entrega.</p>
+      <div class="actions hero-actions editorial-actions">
+        <a class="btn btn-primary" href="#contacto">Hablemos del proyecto <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+        <a class="btn btn-quiet" href="assets/cv-pedro-romero-alvarez.pdf" download>Descargar CV <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14m-5-5 5 5 5-5" /></svg></a>
       </div>
-      <div class="actions hero-actions">
-        <a class="btn btn-primary" href="assets/cv-pedro-romero-alvarez.pdf" download>Descargar CV</a>
-        <a class="btn btn-quiet" href="#casos">Ver casos técnicos</a>
-      </div>
-      <p class="hero-links"><a href="#contacto">Contactar</a> · <a href="#servicios">Explorar servicios</a></p>
-      <p class="disponibilidad">Abierto a contrato laboral y proyectos freelance · Remoto en España e híbrido en Tarragona y el Tarragonès</p>
-      <ul class="hero-credentials" aria-label="Experiencia y credenciales">
-        <li><strong>Desde 2019</strong><span>Experiencia Salesforce</span></li>
-        <li><strong>8 certificaciones</strong><span>Platform Developer II y Integration Architect</span></li>
-      </ul>
+      <p class="hero-links"><a href="#casos">Ver casos técnicos</a> <span aria-hidden="true">·</span> <a href="#servicios">Explorar servicios</a></p>
+      <p class="disponibilidad">Abierto a contrato laboral y proyectos freelance.</p>
     </div>
+    <div class="editorial-feature">
+      <figure class="editorial-portrait">
+        <img src="assets/foto.jpg" alt="Pedro Romero Álvarez" width="720" height="900" fetchpriority="high" />
+        <figcaption><strong>Pedro Romero</strong><span>Altafulla · Tarragona</span></figcaption>
+      </figure>
+      <a class="editorial-case-link" href="/caso/webhook-pagos-salesforce/">
+        <span class="editorial-kicker">Caso destacado</span>
+        <strong>Cobros de admisiones</strong>
+        <span>Salesforce · API REST · Webhooks</span>
+        <span class="editorial-case-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10" /></svg></span>
+      </a>
+    </div>
+  </div>
+  <div class="wrap editorial-proof">
+    <ul class="hero-credentials" aria-label="Experiencia y credenciales">
+      <li><strong>Desde 2019</strong><span>Desarrollo Salesforce</span></li>
+      <li><strong>8 certificaciones</strong><span>Platform Developer II e Integration Architect</span></li>
+      <li><strong>Remoto en España</strong><span>También híbrido en Tarragona y el Tarragonès</span></li>
+    </ul>
+    <p class="hero-meta">Reuniones en español · Documentación y comunicación escrita en inglés</p>
+  </div>
+</section>
+
+<section id="casos" class="block">
+  <div class="wrap">
+    <p class="editorial-kicker chapter-marker">01 / Experiencia aplicada</p>
+    <div class="block-head case-heading">
+      <h2 class="say">Proyectos reales. Así he resuelto algunos problemas.</h2>
+      <a class="section-link" href="#portfolio">Ver proyectos técnicos <span aria-hidden="true">→</span></a>
+    </div>
+
+    <p class="section-intro"><a href="#caso-cobros">Cobros de admisiones</a> · <a href="#caso-drupal">Drupal y Service Cloud</a> · <a href="#caso-consentimientos">Consentimientos con LWC y OTP</a></p>
+
+    <div class="proj" id="caso-cobros">
+      <div class="proj-head">
+        <h3>Cobros de admisiones con una pasarela de pago</h3>
+        <p>En un proyecto de admisiones, los cobros se gestionaban a mano. Construí una integración para que Salesforce generara el enlace de pago, lo enviara por correo y recibiera la confirmación por webhook. Con esa respuesta, se actualiza el estado de la admisión.</p>
+        <p>Trabajé con el equipo de la pasarela para definir los endpoints y los datos que intercambiábamos. Lo fui construyendo por fases:</p>
+        <ol class="proj-steps">
+          <li>El cobro de tasas, en un solo pago.</li>
+          <li>Un webhook idempotente. La pasarela me envía el id del pago y Salesforce actualiza la admisión.</li>
+          <li>La reserva, en uno o dos pagos y con plazo.</li>
+          <li>Las anulaciones, con devolución o sin ella.</li>
+        </ol>
+        <p>Así, el estado de la admisión se actualiza sin que el equipo tenga que hacerlo manualmente.</p>
+        <p><a href="/caso/webhook-pagos-salesforce/">Leer el caso de la integración de pagos y su webhook</a></p>
+        </div>
+        <div class="editorial-simulator">
+          <div class="editorial-simulator-copy">
+            <p class="editorial-kicker">Demostración interactiva</p>
+            <h4>Qué pasa cuando algo falla</h4>
+            <p>Reenvía un aviso o simula una caída del ERP. Verás cómo se evita duplicar un pago y cómo se recupera una sincronización.</p>
+          </div>
     <figure class="log" aria-label="Registro simulado de una integración">
       <figcaption class="log-head"><span>integracion.log</span><span>simulación</span></figcaption>
       <ol class="log-lines" id="registro" aria-live="polite">
@@ -88,12 +135,113 @@
         <p class="log-hint">Pulsa y mira qué pasa. Es una simulación en tu navegador, no llama a ningún servidor.</p>
       </div>
     </figure>
+        </div>
+      <article class="case">
+        <p class="case-tag">Pagos · Apex REST · OAuth 2.0</p>
+        <div>
+          <h4>Webhook de pagos que no duplica</h4>
+          <dl class="case-steps">
+            <div><dt>Problema</dt><dd>La pasarela puede reenviar el mismo aviso. Sin control, cada reenvío crearía otro pago.</dd></div>
+            <div><dt>Decisión</dt><dd>Upsert por External ID con el identificador de la pasarela.</dd></div>
+            <div><dt>Resultado</dt><dd>Cada pago se registra una vez, llegue el aviso las veces que llegue.</dd></div>
+          </dl>
+          <details class="replay">
+            <summary>Ver el antes y el después</summary>
+            <figure class="log" aria-label="Simulación del aviso de pago repetido, sin y con idempotencia">
+              <figcaption class="log-head"><span>pagos.log</span><span>simulación</span></figcaption>
+              <ol class="log-lines">
+                <li class="log-sep">Sin idempotencia</li>
+                <li><time>14:02:11</time><code>POST /apexrest/pagos</code><b class="s2">201</b><span>pago creado</span></li>
+                <li class="f-fault"><time>14:02:15</time><code>POST /apexrest/pagos</code><b class="s5">201</b><span>reenvío: otro pago, duplicado</span></li>
+                <li class="log-sep">Con upsert por External ID</li>
+                <li><time>14:02:11</time><code>POST /apexrest/pagos</code><b class="s2">201</b><span>pago creado</span></li>
+                <li class="f-ok"><time>14:02:15</time><code>POST /apexrest/pagos</code><b class="s2">200</b><span>reenvío: ya existía, sin duplicado</span></li>
+              </ol>
+            </figure>
+          </details>
+        </div>
+      </article>
+      <article class="case">
+        <p class="case-tag">Cobros · Custom Metadata · Batch</p>
+        <div>
+          <h4>Reglas de cobro sin despliegues</h4>
+          <dl class="case-steps">
+            <div><dt>Problema</dt><dd>Cada cambio de regla exigía tocar código y desplegar.</dd></div>
+            <div><dt>Decisión</dt><dd>Mover las reglas a Custom Metadata, con 12 plantillas.</dd></div>
+            <div><dt>Resultado</dt><dd>Negocio cambia las reglas sin pasar por desarrollo.</dd></div>
+          </dl>
+          <details class="replay">
+            <summary>Ver el antes y el después</summary>
+            <figure class="log" aria-label="Simulación del cambio de una regla de cobro, antes y después">
+              <figcaption class="log-head"><span>cobros.log</span><span>simulación</span></figcaption>
+              <ol class="log-lines">
+                <li class="log-sep">Antes</li>
+                <li><time>lunes</time><code>cambiar una regla de cobro</code><b class="s3">petición</b><span>negocio la pide a desarrollo</span></li>
+                <li class="f-fault"><time>después</time><code>código, pruebas y despliegue</code><b class="s5">espera</b><span>la regla no cambia hasta desplegar</span></li>
+                <li class="log-sep">Con las reglas en Custom Metadata</li>
+                <li class="f-ok"><time>lunes</time><code>editar la plantilla de cobro</code><b class="s2">hecho</b><span>negocio cambia la regla, sin despliegue</span></li>
+                <li><time>noche</time><code>batch de cobros caducados</code><b class="s2">ok</b><span>cancela el cobro y cierra su oportunidad</span></li>
+              </ol>
+            </figure>
+          </details>
+        </div>
+      </article>
+    </div>
+
+    <div class="proj" id="caso-drupal">
+      <div class="proj-head">
+        <h3>Un portal Drupal conectado con Service Cloud</h3>
+        <p>Participé en la puesta en marcha del chat web, WhatsApp y Omni-Channel en Service Cloud. El proyecto incluía un portal Drupal conectado a Salesforce; un compañero se encargó de la parte de Drupal.</p>
+        <p><a href="/integraciones-salesforce/">Ver más ejemplos de integración</a></p>
+      </div>
+    </div>
+
+    <div class="proj">
+      <div class="proj-head">
+        <h3>Protección de datos en una aseguradora</h3>
+        <p>Trabajé en dos procesos diferentes: el borrado de datos personales y la firma de consentimientos. Ambos exigían cuidar las dependencias entre registros, los permisos y la comunicación con sistemas externos.</p>
+      </div>
+      <article class="case">
+        <p class="case-tag">RGPD · Apex · Sharing</p>
+        <div>
+          <h4>Borrado en cascada</h4>
+          <p class="case-intro">Un sistema externo envía un identificador y Salesforce localiza la cuenta. A partir de ahí hay que revisar oportunidades, pólizas, suplementos, presupuestos y otros registros relacionados. El borrado sigue el orden de las dependencias: la cuenta se elimina al final, cuando ya no queda información que dependa de ella.</p>
+          <dl class="case-steps">
+            <div><dt>Problema</dt><dd>El motor de borrado estaba en producción con 8 defectos.</dd></div>
+            <div><dt>Decisión</dt><dd>Reglas explícitas por cada dependencia entre objetos.</dd></div>
+            <div><dt>Resultado</dt><dd>Se borra lo que depende del dato y se conserva lo que todavía usa otro registro.</dd></div>
+          </dl>
+          <details class="replay">
+            <summary>Ver el antes y el después</summary>
+            <figure class="log" aria-label="Simulación del borrado de una simulación y su oportunidad, antes y después">
+              <figcaption class="log-head"><span>borrado.log</span><span>simulación</span></figcaption>
+              <ol class="log-lines">
+                <li class="log-sep">Antes</li>
+                <li><time>paso 1</time><code>borrar simulación</code><b class="s2">ok</b><span>simulación eliminada</span></li>
+                <li class="f-fault"><time>paso 2</time><code>oportunidad asociada</code><b class="s5">sigue</b><span>se queda huérfana, sin simulaciones</span></li>
+                <li class="log-sep">Con una regla por dependencia</li>
+                <li><time>paso 1</time><code>borrar simulación</code><b class="s2">ok</b><span>simulación eliminada</span></li>
+                <li class="f-ok"><time>paso 2</time><code>oportunidad sin más simulaciones</code><b class="s2">borrada</b><span>no queda nada huérfano</span></li>
+                <li><time>si no</time><code>oportunidad con otra simulación</code><b class="s2">se conserva</b><span>solo se borra la simulación pedida</span></li>
+              </ol>
+            </figure>
+          </details>
+        </div>
+      </article>
+      <article class="case" id="caso-consentimientos">
+        <p class="case-tag">RGPD · LWC · API REST</p>
+        <div>
+          <h4>Firma de consentimientos con código de un solo uso (OTP)</h4>
+          <p class="case-intro">Desde un LWC se puede revisar y corregir el correo o el móvil de contacto. Salesforce consulta al middleware qué consentimientos están pendientes y los muestra en un iframe antes de la firma mediante un código de un solo uso.</p>
+        </div>
+      </article>
+    </div>
   </div>
-  <p class="wrap hero-meta">Altafulla (Tarragona) · Reuniones en español · Documentación y comunicación escrita en inglés</p>
 </section>
 
 <section id="servicios" class="block block-tint">
   <div class="wrap">
+    <p class="editorial-kicker chapter-marker">02 / Servicios Salesforce</p>
     <h2 class="say">¿Qué necesitas resolver en Salesforce?</h2>
     <p class="section-intro">¿Necesitas apoyo en un proyecto Salesforce o tienes un problema concreto que resolver? Estas son las cuatro áreas en las que más puedo ayudarte.</p>
     <div class="service-cards">
@@ -158,132 +306,6 @@
   </div>
 </section>
 
-<section id="casos" class="block">
-  <div class="wrap">
-    <div class="block-head case-heading">
-      <h2 class="say">Proyectos reales. Así he resuelto algunos problemas.</h2>
-      <a class="section-link" href="#portfolio">Ver proyectos técnicos <span aria-hidden="true">→</span></a>
-    </div>
-
-    <p class="section-intro"><a href="#caso-drupal">Drupal y Service Cloud</a> · <a href="#caso-consentimientos">Consentimientos con LWC y OTP</a> · <a href="#caso-cobros">Cobros de admisiones</a></p>
-
-    <div class="proj" id="caso-drupal">
-      <div class="proj-head">
-        <h3>Un portal Drupal conectado con Service Cloud</h3>
-        <p>Participé en la puesta en marcha del chat web, WhatsApp y Omni-Channel en Service Cloud. El proyecto incluía un portal Drupal conectado a Salesforce; un compañero se encargó de la parte de Drupal.</p>
-        <p><a href="/integraciones-salesforce/">Ver más ejemplos de integración</a></p>
-      </div>
-    </div>
-
-    <div class="proj" id="caso-cobros">
-      <div class="proj-head">
-        <h3>Cobros de admisiones con una pasarela de pago</h3>
-        <p>En un proyecto de admisiones, los cobros se gestionaban a mano. Construí una integración para que Salesforce generara el enlace de pago, lo enviara por correo y recibiera la confirmación por webhook. Con esa respuesta, se actualiza el estado de la admisión.</p>
-        <p>Trabajé con el equipo de la pasarela para definir los endpoints y los datos que intercambiábamos. Lo fui construyendo por fases:</p>
-        <ol class="proj-steps">
-          <li>El cobro de tasas, en un solo pago.</li>
-          <li>Un webhook idempotente. La pasarela me envía el id del pago y Salesforce actualiza la admisión.</li>
-          <li>La reserva, en uno o dos pagos y con plazo.</li>
-          <li>Las anulaciones, con devolución o sin ella.</li>
-        </ol>
-        <p>Así, el estado de la admisión se actualiza sin que el equipo tenga que hacerlo manualmente.</p>
-        <p><a href="/caso/webhook-pagos-salesforce/">Leer el caso de la integración de pagos y su webhook</a></p>
-      </div>
-      <article class="case">
-        <p class="case-tag">Pagos · Apex REST · OAuth 2.0</p>
-        <div>
-          <h4>Webhook de pagos que no duplica</h4>
-          <dl class="case-steps">
-            <div><dt>Problema</dt><dd>La pasarela puede reenviar el mismo aviso. Sin control, cada reenvío crearía otro pago.</dd></div>
-            <div><dt>Decisión</dt><dd>Upsert por External ID con el identificador de la pasarela.</dd></div>
-            <div><dt>Resultado</dt><dd>Cada pago se registra una vez, llegue el aviso las veces que llegue.</dd></div>
-          </dl>
-          <details class="replay">
-            <summary>Ver el antes y el después</summary>
-            <figure class="log" aria-label="Simulación del aviso de pago repetido, sin y con idempotencia">
-              <figcaption class="log-head"><span>pagos.log</span><span>simulación</span></figcaption>
-              <ol class="log-lines">
-                <li class="log-sep">Sin idempotencia</li>
-                <li><time>14:02:11</time><code>POST /apexrest/pagos</code><b class="s2">201</b><span>pago creado</span></li>
-                <li class="f-fault"><time>14:02:15</time><code>POST /apexrest/pagos</code><b class="s5">201</b><span>reenvío: otro pago, duplicado</span></li>
-                <li class="log-sep">Con upsert por External ID</li>
-                <li><time>14:02:11</time><code>POST /apexrest/pagos</code><b class="s2">201</b><span>pago creado</span></li>
-                <li class="f-ok"><time>14:02:15</time><code>POST /apexrest/pagos</code><b class="s2">200</b><span>reenvío: ya existía, sin duplicado</span></li>
-              </ol>
-            </figure>
-          </details>
-        </div>
-      </article>
-      <article class="case">
-        <p class="case-tag">Cobros · Custom Metadata · Batch</p>
-        <div>
-          <h4>Reglas de cobro sin despliegues</h4>
-          <dl class="case-steps">
-            <div><dt>Problema</dt><dd>Cada cambio de regla exigía tocar código y desplegar.</dd></div>
-            <div><dt>Decisión</dt><dd>Mover las reglas a Custom Metadata, con 12 plantillas.</dd></div>
-            <div><dt>Resultado</dt><dd>Negocio cambia las reglas sin pasar por desarrollo.</dd></div>
-          </dl>
-          <details class="replay">
-            <summary>Ver el antes y el después</summary>
-            <figure class="log" aria-label="Simulación del cambio de una regla de cobro, antes y después">
-              <figcaption class="log-head"><span>cobros.log</span><span>simulación</span></figcaption>
-              <ol class="log-lines">
-                <li class="log-sep">Antes</li>
-                <li><time>lunes</time><code>cambiar una regla de cobro</code><b class="s3">petición</b><span>negocio la pide a desarrollo</span></li>
-                <li class="f-fault"><time>después</time><code>código, pruebas y despliegue</code><b class="s5">espera</b><span>la regla no cambia hasta desplegar</span></li>
-                <li class="log-sep">Con las reglas en Custom Metadata</li>
-                <li class="f-ok"><time>lunes</time><code>editar la plantilla de cobro</code><b class="s2">hecho</b><span>negocio cambia la regla, sin despliegue</span></li>
-                <li><time>noche</time><code>batch de cobros caducados</code><b class="s2">ok</b><span>cancela el cobro y cierra su oportunidad</span></li>
-              </ol>
-            </figure>
-          </details>
-        </div>
-      </article>
-    </div>
-
-    <div class="proj">
-      <div class="proj-head">
-        <h3>Protección de datos en una aseguradora</h3>
-        <p>Trabajé en dos procesos diferentes: el borrado de datos personales y la firma de consentimientos. Ambos exigían cuidar las dependencias entre registros, los permisos y la comunicación con sistemas externos.</p>
-      </div>
-      <article class="case">
-        <p class="case-tag">RGPD · Apex · Sharing</p>
-        <div>
-          <h4>Borrado en cascada</h4>
-          <p class="case-intro">Un sistema externo envía un identificador y Salesforce localiza la cuenta. A partir de ahí hay que revisar oportunidades, pólizas, suplementos, presupuestos y otros registros relacionados. El borrado sigue el orden de las dependencias: la cuenta se elimina al final, cuando ya no queda información que dependa de ella.</p>
-          <dl class="case-steps">
-            <div><dt>Problema</dt><dd>El motor de borrado estaba en producción con 8 defectos.</dd></div>
-            <div><dt>Decisión</dt><dd>Reglas explícitas por cada dependencia entre objetos.</dd></div>
-            <div><dt>Resultado</dt><dd>Se borra lo que depende del dato y se conserva lo que todavía usa otro registro.</dd></div>
-          </dl>
-          <details class="replay">
-            <summary>Ver el antes y el después</summary>
-            <figure class="log" aria-label="Simulación del borrado de una simulación y su oportunidad, antes y después">
-              <figcaption class="log-head"><span>borrado.log</span><span>simulación</span></figcaption>
-              <ol class="log-lines">
-                <li class="log-sep">Antes</li>
-                <li><time>paso 1</time><code>borrar simulación</code><b class="s2">ok</b><span>simulación eliminada</span></li>
-                <li class="f-fault"><time>paso 2</time><code>oportunidad asociada</code><b class="s5">sigue</b><span>se queda huérfana, sin simulaciones</span></li>
-                <li class="log-sep">Con una regla por dependencia</li>
-                <li><time>paso 1</time><code>borrar simulación</code><b class="s2">ok</b><span>simulación eliminada</span></li>
-                <li class="f-ok"><time>paso 2</time><code>oportunidad sin más simulaciones</code><b class="s2">borrada</b><span>no queda nada huérfano</span></li>
-                <li><time>si no</time><code>oportunidad con otra simulación</code><b class="s2">se conserva</b><span>solo se borra la simulación pedida</span></li>
-              </ol>
-            </figure>
-          </details>
-        </div>
-      </article>
-      <article class="case" id="caso-consentimientos">
-        <p class="case-tag">RGPD · LWC · API REST</p>
-        <div>
-          <h4>Firma de consentimientos con código de un solo uso (OTP)</h4>
-          <p class="case-intro">Desde un LWC se puede revisar y corregir el correo o el móvil de contacto. Salesforce consulta al middleware qué consentimientos están pendientes y los muestra en un iframe antes de la firma mediante un código de un solo uso.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section id="metodo" class="block">
   <div class="wrap">
     <h2 class="say">Cómo trabajo, desde la primera conversación.</h2>
@@ -320,7 +342,7 @@
 <section id="sobre-mi" class="block block-tint">
   <div class="wrap about">
     <div class="about-side">
-      <img class="about-photo" src="assets/foto.jpg" alt="Pedro Romero Álvarez" width="720" height="900" loading="lazy" />
+      <div class="editorial-profile-note"><p class="editorial-kicker">Sobre mí</p><p><strong>Entender el problema. Diseñar la conexión. Dejarla probada.</strong></p></div>
       <figure class="log log-warm" aria-label="En qué ando ahora">
         <figcaption class="log-head"><span>ahora.log</span><span>noviembre 2026</span></figcaption>
         <ul class="now-lines">
