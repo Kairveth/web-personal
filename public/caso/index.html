@@ -64,7 +64,7 @@
           <h3>Crear por API</h3>
           <p>Postman envía un POST a <code>/services/apexrest/candidaturas</code> con el identificador externo, el nombre y el estado. La API responde 201.</p>
           <figure>
-            <img src="../assets/mini-crm/postman-post.png" alt="Petición POST en Postman con respuesta 201 y test en verde" loading="lazy" />
+            <img src="../assets/mini-crm/postman-post.webp" alt="Petición POST en Postman con respuesta 201 y test en verde" loading="lazy" />
             <figcaption>Creación desde Postman con el test de código 201 en verde.</figcaption>
           </figure>
         </div>
@@ -74,7 +74,7 @@
           <h3>Comprobar en el registro</h3>
           <p>La ficha muestra el estado actual y solo los botones de las transiciones permitidas. Desde Recibida se puede pasar a En revisión o a Descartada.</p>
           <figure>
-            <img src="../assets/mini-crm/record.png" alt="Ficha de Candidatura de prueba 5 en estado Recibida con botones de transición" loading="lazy" />
+            <img src="../assets/mini-crm/record.webp" alt="Ficha de Candidatura de prueba 5 en estado Recibida con botones de transición" loading="lazy" />
             <figcaption>Componente de estado en la ficha.</figcaption>
           </figure>
         </div>
@@ -84,7 +84,7 @@
           <h3>Leer por identificador externo</h3>
           <p>Un GET con <code>IdExterno__c</code> devuelve el estado actual. Los tests comprueban el código de respuesta y el estado.</p>
           <figure>
-            <img src="../assets/mini-crm/postman-get.png" alt="Petición GET en Postman con dos tests en verde" loading="lazy" />
+            <img src="../assets/mini-crm/postman-get.webp" alt="Petición GET en Postman con dos tests en verde" loading="lazy" />
             <figcaption>Lectura del registro con los dos tests en verde.</figcaption>
           </figure>
         </div>
@@ -94,7 +94,7 @@
           <h3>Pasar a Entrevista</h3>
           <p>El trigger valida la transición y encola un Queueable con las candidaturas que acaban de entrar en Entrevista. La llamada externa se hace en el job, no en el trigger.</p>
           <figure>
-            <img src="../assets/mini-crm/apex-jobs.png" alt="Apex Jobs con CandidaturaNotificacionQueueable en estado Completed y cero fallos" loading="lazy" />
+            <img src="../assets/mini-crm/apex-jobs.webp" alt="Apex Jobs con CandidaturaNotificacionQueueable en estado Completed y cero fallos" loading="lazy" />
             <figcaption>El job termina en Completed, sin fallos.</figcaption>
           </figure>
         </div>
@@ -104,7 +104,7 @@
           <h3>Enviar el lote</h3>
           <p>Un único POST lleva todo el lote. Cada elemento tiene <code>idExterno</code>, <code>nombre</code> y <code>estado</code>.</p>
           <figure>
-            <img src="../assets/mini-crm/payload.png" alt="Cuerpo JSON de la petición con estado Entrevista, nombre e identificador externo" loading="lazy" />
+            <img src="../assets/mini-crm/payload.webp" alt="Cuerpo JSON de la petición con estado Entrevista, nombre e identificador externo" loading="lazy" />
             <figcaption>Cuerpo JSON recibido en el destino.</figcaption>
           </figure>
         </div>
