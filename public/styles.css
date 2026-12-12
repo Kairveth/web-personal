@@ -14,9 +14,9 @@
   --paper: #f8f6f0;
   --paper-tint: #eef1e8;
   --surface: #fffefa;
-  --ink: #192d25;
-  --ink-soft: #304b3e;
-  --graphite: #4f6257;
+  --ink: #242a28;
+  --ink-soft: #39423f;
+  --graphite: #515a55;
   --rule: #d4ddd1;
   --accent: #1e4535;
   --on-accent: #fffefa;
@@ -44,9 +44,9 @@
   --paper: #151c19;
   --paper-tint: #1b2520;
   --surface: #202b25;
-  --ink: #eff5eb;
-  --ink-soft: #cedacf;
-  --graphite: #afc1b2;
+  --ink: #edf0ec;
+  --ink-soft: #d1d7d1;
+  --graphite: #b7c0b9;
   --rule: #415047;
   --accent: #d8efcf;
   --on-accent: #172a21;
@@ -427,21 +427,21 @@ h3 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.02em; }
 
 /* Acabado editorial: vidrio solo en cabecera y caso destacado. */
 :root {
-  --hero-sage: #c9dbc9;
-  --hero-amber: #ebd7b6;
+  --hero-sage: #dce3d9;
+  --hero-amber: #eee3ce;
   --glass-rim: #fffefa;
   --glass-shadow: rgb(31 55 42 / .12);
 }
 :root[data-theme="dark"] {
-  --hero-sage: #375748;
-  --hero-amber: #57482e;
+  --hero-sage: #2c4037;
+  --hero-amber: #483f30;
   --glass-rim: #799682;
   --glass-shadow: rgb(0 0 0 / .26);
 }
 .hero {
   background:
-    radial-gradient(ellipse at 87% 55%, color-mix(in srgb, var(--hero-sage) 72%, transparent) 0%, transparent 58%),
-    radial-gradient(ellipse at 100% 12%, color-mix(in srgb, var(--hero-amber) 52%, transparent) 0%, transparent 42%),
+    radial-gradient(ellipse at 87% 55%, color-mix(in srgb, var(--hero-sage) 62%, transparent) 0%, transparent 58%),
+    radial-gradient(ellipse at 100% 12%, color-mix(in srgb, var(--hero-amber) 26%, transparent) 0%, transparent 42%),
     var(--paper);
 }
 .hero-feature {
