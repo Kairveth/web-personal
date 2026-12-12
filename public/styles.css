@@ -178,6 +178,7 @@ h1 .voz { display: inline-block; font-size: 1.06em; text-decoration: underline w
 .log-btn { font: 500 .8125rem var(--mono); color: var(--log-ink); background: color-mix(in srgb, var(--log-ink) 6%, transparent); border: 1px solid var(--log-rule); border-radius: 6px; padding: 8px 12px; cursor: pointer; transition: border-color .2s ease, background-color .2s ease, transform .15s ease; }
 .log-btn::before { content: '\25B8'; margin-right: 8px; color: var(--ok); }
 .log-btn-fault::before { color: var(--fault); }
+.log-btn:focus-visible { outline-color: var(--log-dim); }
 .log-btn:hover { border-color: var(--log-dim); background: color-mix(in srgb, var(--log-ink) 10%, transparent); }
 .log-btn:active { transform: scale(.97); }
 .log-btn[aria-disabled='true'] { opacity: .5; cursor: progress; }
