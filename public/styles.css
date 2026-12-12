@@ -79,7 +79,7 @@ main:focus { outline: none; }
 .voz { font-family: var(--voz); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
 
 /* Cabecera */
-.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--rule); }
+.top { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--rule); }
 .top-inner { display: flex; align-items: center; gap: 12px; height: 64px; position: relative; scroll-target-group: auto; }
 .brand { margin-right: auto; }
 .theme-toggle { display: inline-grid; place-items: center; flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid var(--rule); border-radius: 8px; background: none; color: var(--ink); cursor: pointer; transition: border-color .2s ease; }
@@ -424,3 +424,48 @@ h3 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.02em; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+/* Acabado editorial: vidrio solo en cabecera y caso destacado. */
+:root {
+  --hero-sage: #c9dbc9;
+  --hero-amber: #ebd7b6;
+  --glass-rim: #fffefa;
+  --glass-shadow: rgb(31 55 42 / .12);
+}
+:root[data-theme="dark"] {
+  --hero-sage: #375748;
+  --hero-amber: #57482e;
+  --glass-rim: #799682;
+  --glass-shadow: rgb(0 0 0 / .26);
+}
+.hero {
+  background:
+    radial-gradient(ellipse at 87% 55%, color-mix(in srgb, var(--hero-sage) 72%, transparent) 0%, transparent 58%),
+    radial-gradient(ellipse at 100% 12%, color-mix(in srgb, var(--hero-amber) 52%, transparent) 0%, transparent 42%),
+    var(--paper);
+}
+.hero-feature {
+  border-radius: 16px;
+  box-shadow: 0 12px 30px -14px var(--glass-shadow), inset 0 1px var(--glass-rim);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .top {
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    -webkit-backdrop-filter: blur(10px) saturate(115%);
+    backdrop-filter: blur(10px) saturate(115%);
+  }
+  .hero-feature {
+    background: color-mix(in srgb, var(--surface) 85%, transparent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+  .hero { background: var(--paper); }
+  .top, .hero-feature {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .top { background: var(--paper); }
+  .hero-feature { background: var(--surface); box-shadow: none; }
+}
