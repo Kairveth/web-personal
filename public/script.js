@@ -9,7 +9,7 @@
   const paint = () => {
     const t = current();
     root.dataset.themeNow = t;
-    if (themeMeta) themeMeta.content = t === 'dark' ? '#141618' : '#f4f5f7';
+    if (themeMeta) themeMeta.content = t === 'dark' ? '#151c19' : '#f8f6f0';
     if (themeBtn) {
       const dark = t === 'dark';
       themeBtn.setAttribute('aria-pressed', String(dark));
@@ -37,7 +37,7 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) { close(); toggle.focus(); } });
   }
 
-  // Registro del hero: simulación local, no llama a ningún servidor.
+  // Registro del caso de cobros: simulación local, no llama a ningún servidor.
   const list = document.getElementById('registro');
   const resend = document.getElementById('reenviar');
   const outage = document.getElementById('caida');
