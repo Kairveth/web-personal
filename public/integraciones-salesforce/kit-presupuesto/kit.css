@@ -1,0 +1,24 @@
+.sf-kit { padding-bottom: 2rem; }
+.kit-hero { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; gap: clamp(1.25rem, 4vw, 3rem); margin-block: 1.6rem 2.8rem; }
+.kit-hero h1 { font-size: clamp(2.15rem, 4.7vw, 3.75rem); line-height: 1.06; max-width: 17ch; }
+.kit-hero .lead { max-width: 53ch; }
+.sf-kit .actions { row-gap: .6rem; }
+.sf-kit .actions a { min-height: 44px; text-align: center; }
+.kit-example, .kit-full { border: 1px solid currentColor; border-radius: 1rem; padding: clamp(1.15rem, 3.2vw, 2rem); }
+.kit-example h2 { font-size: 1.35rem; }
+.kit-example dl { margin: 1rem 0; }
+.kit-example dl div { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline; padding-block: .6rem; border-top: 1px solid currentColor; }
+.kit-example dd { font-weight: 700; margin: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.kit-example > p:last-child, .kit-note { font-size: .9rem; margin-bottom: 0; }
+.kit-checks { padding-left: 1.6rem; }
+.kit-checks li { padding-left: .35rem; margin-block: .6rem; }
+.sf-kit section { scroll-margin-block-start: 1rem; }
+@media (max-width: 680px) {
+  .kit-hero { grid-template-columns: 1fr; }
+  .kit-hero h1 { max-width: 18ch; }
+}
+.sf-kit .eyebrow { margin-top: 0; }
+.sf-kit section h2, .sf-kit .kit-example h2 { margin-top: .55rem; }
+.sf-kit .kit-checks > li { grid-template-columns: 1.5rem minmax(0, 1fr); gap: .55rem; padding: .8rem 0; margin: 0; }
+.sf-kit .kit-checks > li::before { padding-top: 0; }
+.sf-kit #muestra .actions { margin-block: 1rem 2rem; }
