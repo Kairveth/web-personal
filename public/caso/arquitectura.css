@@ -1,0 +1,91 @@
+/* Resumen de arquitectura: texto legible en vez de escalar un lienzo panorámico. */
+.architecture { --flow-gap: 1.25rem; }
+.caso .architecture-intro { margin-block: 0 1.2rem; }
+.caso .architecture-flow {
+  display: grid;
+  gap: var(--flow-gap);
+  border: 0;
+  margin-block: 0 1.5rem;
+}
+.caso .architecture-flow > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  gap: .75rem;
+  padding: .95rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+.caso .architecture-flow > li::before {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  content: counter(paso);
+  font-size: .9rem;
+}
+.architecture-flow > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  bottom: calc(-1 * var(--flow-gap) - 1px);
+  left: 2rem;
+  height: var(--flow-gap);
+  border-inline-start: 2px solid var(--accent);
+}
+.caso .architecture-step h3 {
+  font-size: 1.125rem;
+  line-height: 1.25;
+  margin: .2rem 0 .4rem;
+  text-wrap: initial;
+}
+.caso .architecture-step p {
+  margin: 0;
+  font-size: .975rem;
+  line-height: 1.5;
+}
+.architecture-extra-title { font-size: 1.125rem; }
+.architecture-extra {
+  display: grid;
+  gap: .85rem 1.4rem;
+  margin: .65rem 0 1.15rem;
+}
+.architecture-extra > div {
+  padding-inline-start: .8rem;
+  border-inline-start: 2px solid var(--rule);
+}
+.architecture-extra dt { font-weight: 700; }
+.architecture-extra dd {
+  margin: .15rem 0 0;
+  font-size: .975rem;
+  color: var(--graphite);
+}
+.architecture-detail a { display: inline-block; font-weight: 700; }
+.architecture-detail span {
+  display: block;
+  font-size: .9rem;
+  color: var(--graphite);
+}
+@media (min-width: 700px) {
+  .architecture-extra { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 960px) {
+  .caso .architecture-flow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .caso .architecture-flow > li { grid-template-columns: 1fr; gap: .65rem; }
+  .caso .architecture-flow > li::before { width: 2rem; }
+  .architecture-flow > li:not(:last-child)::after {
+    bottom: auto;
+    top: 2rem;
+    left: 100%;
+    width: var(--flow-gap);
+    height: 0;
+    border-inline-start: 0;
+    border-block-start: 2px solid var(--accent);
+  }
+  .caso .architecture-step h3 { margin-top: 0; }
+}

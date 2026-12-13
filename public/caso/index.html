@@ -21,6 +21,7 @@
   <script src="../theme.js"></script>
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="caso.css" />
+  <link rel="stylesheet" href="arquitectura.css" />
 </head>
 <body>
 <main class="wrap caso">
@@ -33,11 +34,35 @@
   <h2>Problema</h2>
   <p>Las candidaturas llegan desde un sistema externo. Si una pasa a Entrevista, hay que avisar a otra aplicación. El reto está en evitar duplicados y bloquear cambios de estado que no estén permitidos.</p>
 
-  <h2>Arquitectura</h2>
-  <figure>
-    <img src="../assets/diagrama-candidaturas.svg" alt="Diagrama del flujo: entrada REST, upsert por IdExterno, trigger de transiciones, Queueable de notificación con reintento, sistema externo, LWC de estado y batch de retención" />
-    <figcaption>Flujo según el código del repositorio, versión auditada el 29/10/2026. Cada caja es una clase u objeto del repo. Si el código cambia, el diagrama se regenera.</figcaption>
-  </figure>
+  <section id="arquitectura" class="architecture" aria-labelledby="arquitectura-titulo">
+    <h2 id="arquitectura-titulo">Arquitectura</h2>
+    <p class="architecture-intro">De la candidatura al aviso de entrevista, en cuatro pasos.</p>
+    <ol class="architecture-flow" aria-label="Flujo principal de candidaturas">
+      <li><div class="architecture-step">
+        <h3>Recibir la candidatura</h3>
+        <p>Un sistema externo envía la candidatura y su identificador a la API de Salesforce.</p>
+      </div></li>
+      <li><div class="architecture-step">
+        <h3>Guardar sin duplicar</h3>
+        <p>Si la referencia ya existe, se actualiza el mismo registro en lugar de crear otro.</p>
+      </div></li>
+      <li><div class="architecture-step">
+        <h3>Validar el cambio de estado</h3>
+        <p>Se comprueba que la transición está permitida. Solo al pasar a Entrevista se encola el aviso.</p>
+      </div></li>
+      <li><div class="architecture-step">
+        <h3>Avisar al otro sistema</h3>
+        <p>El aviso se envía en segundo plano. Si la llamada falla, se hace un segundo intento.</p>
+      </div></li>
+    </ol>
+
+    <h3 class="architecture-extra-title">Otras piezas del caso</h3>
+    <dl class="architecture-extra">
+      <div><dt>Consulta de estado</dt><dd>La ficha muestra el estado actual y las transiciones disponibles.</dd></div>
+      <div><dt>Retención</dt><dd>Un proceso periódico anonimiza candidaturas descartadas según el plazo definido.</dd></div>
+    </dl>
+    <p class="architecture-detail"><a href="../assets/diagrama-candidaturas.svg">Ver el diagrama técnico completo (SVG)</a> <span>Clases, objetos y dependencias de la versión auditada el 29/10/2026.</span></p>
+  </section>
 
   <h2>Decisiones y alternativas descartadas</h2>
   <div class="decisiones">
