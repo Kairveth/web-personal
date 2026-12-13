@@ -25,7 +25,7 @@
   <nav aria-label="Ruta de navegación"><a class="caso-back" href="/">Inicio</a> · <a href="/integraciones-salesforce/">Integraciones Salesforce</a></nav>
   <p class="eyebrow">Caso de integración · Apex REST · Webhooks</p>
   <h1>Integración de pagos en Salesforce sin duplicar registros</h1>
-  <p class="lead">En un proyecto de admisiones, el equipo actualizaba a mano el estado del cobro. La integración conectó Salesforce con una pasarela de pago para actualizar la admisión al recibir la confirmación.</p>
+  <p class="lead">En un proyecto de admisiones, el equipo actualizaba cada cobro a mano. Conecté Salesforce con una pasarela de pago para que la admisión se actualizara al confirmarse el pago, incluso si el aviso llegaba más de una vez.</p>
   <section>
     <h2>Del enlace de pago a la confirmación</h2>
     <p>Salesforce genera un enlace y lo envía por correo. La pasarela confirma el pago con un webhook, es decir, un aviso automático entre sistemas. Salesforce vincula el aviso con la admisión y actualiza su estado. El trabajo se hizo por fases para cubrir tasas, reservas en uno o dos pagos y anulaciones.</p>
@@ -37,7 +37,7 @@
     <p><a href="/#caso-cobros">Ver la simulación del aviso repetido en la portada</a>.</p>
   </section>
   <section class="service-page-cta">
-    <h2>¿Necesitas conectar Salesforce con otra plataforma?</h2>
+    <h2>¿Necesitas conectar Salesforce con otro sistema?</h2>
     <p><a href="/integraciones-salesforce/">Ver el servicio de integraciones Salesforce y API REST</a> o <a href="/contacto/#integraciones">consultar tu caso</a>.</p>
   </section>
   <p><a href="/integraciones-salesforce/kit-presupuesto/">Checklist gratuita para presupuestar una integración como esta</a></p>
