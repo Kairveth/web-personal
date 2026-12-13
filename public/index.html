@@ -25,6 +25,7 @@
   <link rel="preload" href="assets/fonts/newsreader-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin />
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/recursos/recursos.css" />
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -39,6 +40,7 @@
       <a href="#servicios">Servicios</a>
       <a href="#portfolio">Proyectos propios</a>
       <a href="#sobre-mi">Sobre mí</a>
+      <a href="#recursos">Recursos</a>
       <a class="nav-cta" href="#contacto">Contactar</a>
     </nav>
     <button class="theme-toggle" type="button" id="tema" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro">
@@ -60,7 +62,7 @@
       <h1>Desarrollo e <span class="voz">integraciones Salesforce</span></h1>
       <p class="lead">Conecto Salesforce con ERP, portales y otros sistemas. Desarrollo con Apex, LWC y Flow, con entregas probadas y fáciles de mantener.</p>
       <div class="actions hero-actions">
-        <a class="btn btn-primary" href="#contacto">Contactar</a>
+        <a class="btn btn-primary" href="#recorridos">Encuentra tu punto de partida</a>
         <a class="btn btn-quiet" href="assets/cv-pedro-romero-alvarez.pdf" download>Descargar CV</a>
       </div>
       <p class="hero-credentials"><strong>Desde 2019</strong><span aria-hidden="true">·</span><strong>8 certificaciones</strong></p>
@@ -72,9 +74,37 @@
     </aside>
   </div>
   <div class="wrap hero-meta">
-    <p class="hero-links"><a href="#casos">Ver casos técnicos</a> · <a href="#servicios">Explorar servicios</a></p>
     <p>Platform Developer II e Integration Architect. Abierto a contrato laboral y proyectos freelance.</p>
     <p>Altafulla (Tarragona) · Remoto en España e híbrido en Tarragona y el Tarragonès · Reuniones en español, documentación y comunicación escrita en inglés.</p>
+  </div>
+</section>
+
+<section id="recorridos" class="block journey-block" aria-labelledby="recorridos-titulo">
+  <div class="wrap">
+    <h2 id="recorridos-titulo" class="say">¿Qué necesitas ver primero?</h2>
+    <div class="journey-grid">
+      <article class="journey-card">
+        <p class="journey-label">Selección</p>
+        <h3>Incorporar a un perfil Salesforce</h3>
+        <p>Experiencia desde 2019, ocho certificaciones y disponibilidad para contrato laboral.</p>
+        <a class="section-link" href="/assets/cv-pedro-romero-alvarez.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
+        <a href="/contacto/#seleccion">Hablar de una vacante</a>
+      </article>
+      <article class="journey-card">
+        <p class="journey-label">Gestión de proyectos</p>
+        <h3>Sacar adelante un proyecto</h3>
+        <p>Qué puedo asumir, cómo acoto la entrega y cómo me incorporo a un equipo en marcha.</p>
+        <a class="section-link" href="/salesforce-freelance/">Ver cómo colaboro <span aria-hidden="true">→</span></a>
+        <a href="/contacto/#propuesta">Consultar un proyecto</a>
+      </article>
+      <article class="journey-card">
+        <p class="journey-label">Liderazgo técnico</p>
+        <h3>Revisar cómo resuelvo un problema</h3>
+        <p>Un webhook de pagos que puede repetirse sin duplicar registros en Salesforce.</p>
+        <a class="section-link" href="/caso/webhook-pagos-salesforce/">Leer el caso de pagos <span aria-hidden="true">→</span></a>
+        <a href="/caso/">Ver decisiones y código de un proyecto propio</a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -416,7 +446,21 @@
   </div>
 </section>
 
-<section id="desarrollo-web" class="block block-tint">
+<section id="recursos" class="block block-tint resource-home" aria-labelledby="recursos-titulo">
+  <div class="wrap">
+    <div class="block-head">
+      <h2 id="recursos-titulo" class="say">Recursos para equipos Salesforce</h2>
+      <a class="section-link" href="/recursos/">Ver todos los recursos <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="journey-grid">
+      <article class="journey-card"><p class="journey-label">Checklist gratuita</p><h3>Presupuesta una integración</h3><p>Cinco comprobaciones antes de cerrar el precio, con PDF gratuito sin registro.</p><a class="section-link" href="/integraciones-salesforce/kit-presupuesto/">Ver la muestra <span aria-hidden="true">→</span></a></article>
+      <article class="journey-card"><p class="journey-label">Manual</p><h3>Git en un proyecto real</h3><p>Ramas, PR, conflictos y qué comprobar antes de desplegar Salesforce.</p><a class="section-link" href="/recursos/git/">Leer el manual <span aria-hidden="true">→</span></a></article>
+      <article class="journey-card"><p class="journey-label">Roadmap</p><h3>De junior a Tech Lead y más allá</h3><p>Qué practicar, cómo demostrarlo y qué certificación te puede ayudar.</p><a class="section-link" href="/recursos/roadmap-salesforce/">Explorar el roadmap <span aria-hidden="true">→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section id="desarrollo-web" class="block">
   <div class="wrap">
     <h2 class="say">También desarrollo páginas web para negocios y profesionales.</h2>
     <p class="lead">Si necesitas una web para presentar tu negocio o tus servicios, puedo crearla desde cero. Busco que se entienda bien, funcione en móvil y permita contactar sin dar vueltas. Esta misma página es un ejemplo de mi trabajo.</p>
@@ -436,7 +480,7 @@
       <a href="mailto:pedro@pedroralvarez.com?subject=Auditor%C3%ADa%20t%C3%A9cnica%20Salesforce">Auditoría técnica <span aria-hidden="true">↗</span></a>
       <a href="/contacto/#soporte">Soporte Salesforce <span aria-hidden="true">↗</span></a>
       <a href="mailto:pedro@pedroralvarez.com?subject=Proyecto%20de%20p%C3%A1gina%20web">Página web <span aria-hidden="true">↗</span></a>
-      <a href="mailto:pedro@pedroralvarez.com?subject=Oportunidad%20Salesforce%20-%20Recruitment">Oportunidad laboral Salesforce <span aria-hidden="true">↗</span></a>
+      <a href="/contacto/#seleccion">Oportunidad laboral Salesforce <span aria-hidden="true">↗</span></a>
     </div>
     <a class="contact-mail" href="mailto:pedro@pedroralvarez.com">pedro@pedroralvarez.com</a>
     <div class="actions">

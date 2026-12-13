@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Código limpio, pruebas y CI/CD en Salesforce | Pedro Romero</title>
+  <meta name="description" content="Una lista corta para revisar cambios en PR, validar el paquete y preparar una salida si falla la puesta en producción." />
+  <link rel="canonical" href="https://www.pedroralvarez.com/recursos/calidad-y-entrega/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/caso/caso.css" />
+  <link rel="stylesheet" href="/recursos/recursos.css" />
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<main id="main" class="wrap caso service-page resource-guide" tabindex="-1">
+  <nav aria-label="Ruta de navegación"><a class="caso-back" href="/">Inicio</a> · <a href="/recursos/">Recursos</a></nav>
+  <p class="eyebrow">Checklist · Ingeniería</p>
+  <h1>Código limpio, pruebas y CI/CD en Salesforce</h1>
+  <p class="lead">Una lista corta para revisar cambios en PR, validar el paquete y preparar una salida si falla la puesta en producción.</p>
+  <section>
+    <h2>Diseña lo más sencillo que puedas mantener</h2>
+    <p>Elige Flow o Apex por complejidad, volumen, formas de prueba y capacidad de mantenimiento del equipo. No añadas un patrón por costumbre. Separa la orquestación, la lógica del negocio y el acceso a datos cuando ayude a probar o leer el cambio.</p>
+    <ul>
+      <li>Nombres con significado de negocio y métodos con una intención clara.</li>
+      <li>Consultas SOQL y DML fuera de bucles; revisa procesamiento por lotes y límites.</li>
+      <li>Comprueba el acceso a registros, objetos y campos según el contexto de ejecución.</li>
+      <li>Deja un README para arrancar, una decisión de arquitectura para explicar el porqué y una guía operativa para recuperar el servicio.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Prueba comportamientos, no solo cobertura</h2>
+    <p>Para un webhook, comprueba evento correcto, repetición, autenticación fallida y fallo temporal. Para un cambio por lotes, prueba varios registros juntos. Usa datos sintéticos, mocks en llamadas externas y una prueba conjunta cuando el otro sistema forme parte de la entrega.</p>
+    <p class="guide-example">Criterio útil: si el simulador del ERP reenvía el mismo pedido, permanece un solo registro y el equipo puede seguir el fallo sin abrir el código.</p>
+  </section>
+  <section>
+    <h2>Del SHA aprobado al entorno correcto</h2>
+    <ol>
+      <li><div><strong>En PR:</strong> revisión, análisis estático y pruebas proporcionales al cambio. Para un Flow, revisa escenario, permisos y activación, no solo el XML.</div></li>
+      <li><div><strong>Antes de publicar:</strong> confirma organización de destino, SHA, dependencias, paquete validado y aprobador. Acordad qué hará que paréis.</div></li>
+      <li><div><strong>Después:</strong> verifica el recorrido crítico y el canal de avisos. Deja persona responsable, procedimiento de recuperación y tratamiento de datos afectados.</div></li>
+    </ol>
+    <p><a href="https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_validate.html">Validación de despliegues con Salesforce CLI</a> · <a href="/recursos/git/">Manual de Git</a> · <a href="/contacto/#auditoria">Hablar de una revisión técnica</a></p>
+  </section>
+  <footer><a href="/">Pedro Romero Álvarez</a> · <a href="/contacto/">Contacto profesional</a></footer>
+</main>
+</body>
+</html>
