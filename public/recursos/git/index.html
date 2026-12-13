@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Git sin sustos: manual de trabajo en equipo | Pedro Romero</title>
+  <meta name="description" content="Un flujo de trabajo para pasar de un ticket a una PR revisable y recuperarte cuando algo no sale bien." />
+  <link rel="canonical" href="https://www.pedroralvarez.com/recursos/git/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/caso/caso.css" />
+  <link rel="stylesheet" href="/recursos/recursos.css" />
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<main id="main" class="wrap caso service-page resource-guide" tabindex="-1">
+  <nav aria-label="Ruta de navegación"><a class="caso-back" href="/">Inicio</a> · <a href="/recursos/">Recursos</a></nav>
+  <p class="eyebrow">Manual · Git</p>
+  <h1>Git sin sustos: manual de trabajo en equipo</h1>
+  <p class="lead">Un flujo de trabajo para pasar de un ticket a una PR revisable y recuperarte cuando algo no sale bien.</p>
+  <section>
+    <h2>1. Abre la rama desde la base correcta</h2>
+    <p>Confirma la rama que el equipo usa para integrar. En este ejemplo es <code>main</code>. Si el primer comando muestra cambios pendientes, guárdalos o apártalos por separado antes de cambiar de tarea.</p>
+    <pre><code>git status --short
+git fetch origin
+git switch -c feat/CRM-123-resumen origin/main</code></pre>
+  </section>
+  <section>
+    <h2>2. Revisa antes de crear el commit</h2>
+    <p>Añade rutas concretas en vez de subir todo a ciegas; el archivo siguiente es solo un ejemplo Salesforce. Describe el cambio por comportamiento, no con «ajustes varios».</p>
+    <pre><code>git diff
+git add -- force-app/main/default/classes/Pedidos.cls
+git diff --staged
+git commit -m "CRM-123: evita duplicar pedidos reenviados"
+git push -u origin feat/CRM-123-resumen</code></pre>
+    <p>En la PR anota alcance, riesgos, pruebas realizadas y cómo volver atrás. Si aparece un secreto, no basta con borrarlo en otro commit: revócalo o rótalo y comunica la exposición siguiendo el procedimiento del equipo.</p>
+  </section>
+  <section>
+    <h2>3. Resuelve un conflicto sin perder cambios</h2>
+    <p>Si la política permite actualizar por merge, sincroniza la rama de trabajo y resuelve cada fichero conservando la intención de ambos cambios. En Salesforce, presta especial atención a los XML de Flows y permisos. Si no entiendes una parte, llama a su autor antes de elegir un lado.</p>
+    <pre><code>git fetch origin
+git merge origin/main
+git status</code></pre>
+    <p>Revisa los conflictos, añade solo los archivos resueltos y repite las pruebas. Si prefieres cancelar un merge en curso, usa <code>git merge --abort</code>. No uses <code>reset --hard</code> ni sobrescribas ramas compartidas para resolver una duda.</p>
+  </section>
+  <section>
+    <h2>4. Si el cambio ya se fusionó</h2>
+    <p>Prepara una PR de reversión o corrección con el equipo. Si el cambio ya se desplegó, revertir el commit no modifica la organización Salesforce ni recupera datos. Valida el paquete correctivo y trata los efectos en datos o sistemas externos por separado.</p>
+    <p><a href="/recursos/calidad-y-entrega/">Checklist de revisión y despliegue</a> · <a href="https://git-scm.com/docs/git/es.html">Referencia oficial de Git</a></p>
+  </section>
+  <footer><a href="/">Pedro Romero Álvarez</a> · <a href="/contacto/">Contacto profesional</a></footer>
+</main>
+</body>
+</html>

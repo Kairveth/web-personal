@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entrar en un proyecto Salesforce con otro partner | Pedro Romero</title>
+  <meta name="description" content="Cómo repartir decisiones, accesos, revisión y soporte cuando dos proveedores comparten el mismo proyecto." />
+  <link rel="canonical" href="https://www.pedroralvarez.com/recursos/relevo-salesforce/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/caso/caso.css" />
+  <link rel="stylesheet" href="/recursos/recursos.css" />
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<main id="main" class="wrap caso service-page resource-guide" tabindex="-1">
+  <nav aria-label="Ruta de navegación"><a class="caso-back" href="/">Inicio</a> · <a href="/recursos/">Recursos</a></nav>
+  <p class="eyebrow">Plantilla · Incorporación</p>
+  <h1>Entrar en un proyecto Salesforce con otro partner</h1>
+  <p class="lead">Cómo repartir decisiones, accesos, revisión y soporte cuando dos proveedores comparten el mismo proyecto.</p>
+  <section>
+    <h2>Antes de la primera PR: asigna responsables</h2>
+    <ul>
+      <li><strong>Cliente y negocio:</strong> nombran a quien prioriza, acepta y responde por el servicio. Autorizan alcance, accesos y ventana de cambio.</li>
+      <li><strong>Partner actual:</strong> comparte inventario, dependencias, repositorios, pipelines, alertas y trabajo pendiente. Si continúa, se acuerda quién revisa cada parte compartida.</li>
+      <li><strong>Partner entrante:</strong> reproduce una entrega en sandbox, comprueba dependencias y propone qué tareas puede asumir y cuáles todavía requieren apoyo.</li>
+      <li><strong>Release y soporte:</strong> se identifica quién valida, aprueba, ejecuta y verifica en producción, quién atiende una alerta y a quién escala si el fallo cruza sistemas.</li>
+    </ul>
+    <p>Asignad nombres, no solo empresas. No deis por hecho que el partner anterior sigue dando soporte ni que el nuevo puede desplegar.</p>
+  </section>
+  <section>
+    <h2>Qué debe quedar en el traspaso</h2>
+    <p>Mapa de entornos e integraciones, rama vigente, instrucciones para reproducir una entrega, permisos autorizados, incidencias abiertas, decisiones relevantes, dependencias externas y guía operativa. Los accesos deben ser nominales, de mínimo privilegio y con caducidad cuando aplique. Los secretos se rotan o se gestionan por la vía autorizada: nunca por correo, chat o Git.</p>
+  </section>
+  <section>
+    <h2>Ficha de propiedad para copiar</h2>
+    <pre><code>Componente:
+Responsable del servicio:
+Quién ejecuta / revisa / aprueba:
+Entorno y accesos autorizados:
+Alerta, primer contacto y escalado:
+Evidencia de que el nuevo equipo puede operarlo:
+Qué queda pendiente y quién lo resuelve:</code></pre>
+    <p class="guide-example">Antes de dar el relevo por hecho, reproduce un fallo habitual en sandbox. El equipo entrante debe poder diagnosticarlo, recuperar el flujo o saber exactamente a quién escalar. Registrad lo que aún no se pudo comprobar.</p>
+    <p><a href="/salesforce-freelance/">Ver cómo me incorporo a un proyecto en marcha</a> · <a href="/contacto/#propuesta">Consultar una colaboración</a></p>
+  </section>
+  <footer><a href="/">Pedro Romero Álvarez</a> · <a href="/contacto/">Contacto profesional</a></footer>
+</main>
+</body>
+</html>

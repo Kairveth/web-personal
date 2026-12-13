@@ -1,0 +1,18 @@
+.journey-block { padding-block: clamp(2rem, 5vw, 4rem); border-block: 1px solid var(--rule); }
+.journey-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.journey-card { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: clamp(1rem, 2.5vw, 1.65rem); min-width: 0; }
+.journey-card h3 { font-size: clamp(1.13rem, 2vw, 1.45rem); }
+.journey-card p { color: var(--graphite); }
+.journey-card .journey-label { font-size: .79rem; letter-spacing: .04em; font-weight: 700; }
+.journey-card a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; }
+.journey-card .section-link { margin-top: auto; }
+.resource-guide h2 { margin-top: 2rem; }
+.resource-guide section { margin-block: 2rem; }
+.resource-guide pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; border: 1px solid var(--rule); border-radius: .65rem; background: var(--surface); }
+.resource-guide :not(pre) > code { overflow-wrap: anywhere; }
+.resource-guide .guide-example { padding: .8rem 1rem; border-inline-start: .2rem solid var(--accent); background: var(--surface); }
+.resource-guide nav[aria-label="En esta guía"] ul { margin-block: 1rem; }
+@media (max-width: 745px) {
+  .journey-grid { grid-template-columns: 1fr; }
+  .journey-card { gap: .35rem; }
+}
