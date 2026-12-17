@@ -516,6 +516,46 @@ h3 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.02em; }
 }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 
+/* Portada: tres recorridos, con selección en primer plano. */
+#recorridos .journey-card {
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+#recorridos .journey-card:first-child {
+  background: var(--paper-tint);
+  background: radial-gradient(ellipse at 100% 0%, var(--paper-tint), transparent 80%), var(--surface);
+}
+#recorridos .journey-card:focus-within {
+  border-color: var(--accent);
+}
+#recorridos .journey-card a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (min-width: 880px) {
+  #recorridos .journey-grid {
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  }
+  #recorridos .journey-card:first-child {
+    grid-row: span 2;
+    padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  }
+  #recorridos .journey-card:first-child h3 {
+    max-width: 15ch;
+    font-size: clamp(1.65rem, 3.25vw, 2.6rem);
+    line-height: 1.12;
+  }
+  #recorridos .journey-card:first-child .section-link {
+    margin-top: .75rem;
+  }
+}
+@media (max-width: 879px) {
+  #recorridos .journey-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-contrast: more), (forced-colors: active) {
+  #recorridos .journey-card:first-child { background: var(--surface); }
+}
+
 /* Acabado editorial: vidrio solo en cabecera y caso destacado. */
 :root {
   --hero-sage: #dce3d9;
