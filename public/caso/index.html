@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="caso.css" />
   <link rel="stylesheet" href="arquitectura.css" />
+  <script src="arquitectura.js" defer></script>
 </head>
 <body>
 <main class="wrap caso">
@@ -35,33 +36,39 @@
   <p>Las candidaturas llegan desde un sistema externo. Si una pasa a Entrevista, hay que avisar a otra aplicación. El reto está en evitar duplicados y bloquear cambios de estado que no estén permitidos.</p>
 
   <section id="arquitectura" class="architecture" aria-labelledby="arquitectura-titulo">
-    <h2 id="arquitectura-titulo">Arquitectura</h2>
-    <p class="architecture-intro">De la candidatura al aviso de entrevista, en cuatro pasos.</p>
-    <ol class="architecture-flow" aria-label="Flujo principal de candidaturas">
-      <li><div class="architecture-step">
-        <h3>Recibir la candidatura</h3>
-        <p>Un sistema externo envía la candidatura y su identificador a la API de Salesforce.</p>
-      </div></li>
-      <li><div class="architecture-step">
-        <h3>Guardar sin duplicar</h3>
-        <p>Si la referencia ya existe, se actualiza el mismo registro en lugar de crear otro.</p>
-      </div></li>
-      <li><div class="architecture-step">
-        <h3>Validar el cambio de estado</h3>
-        <p>Se comprueba que la transición está permitida. Solo al pasar a Entrevista se encola el aviso.</p>
-      </div></li>
-      <li><div class="architecture-step">
-        <h3>Avisar al otro sistema</h3>
-        <p>El aviso se envía en segundo plano. Si la llamada falla, se hace un segundo intento.</p>
-      </div></li>
-    </ol>
+    <div class="architecture-heading">
+      <h2 id="arquitectura-titulo">Arquitectura</h2>
+      <p class="architecture-intro">De la candidatura al aviso de entrevista, en cuatro pasos.</p>
+    </div>
+    <div class="architecture-content">
+      <ol class="architecture-flow" aria-label="Flujo principal de candidaturas">
+        <li><div class="architecture-step">
+          <h3 data-architecture-reveal>Recibir la candidatura</h3>
+          <p>Un sistema externo envía la candidatura y su identificador a la API de Salesforce.</p>
+        </div></li>
+        <li><div class="architecture-step">
+          <h3 data-architecture-reveal>Guardar sin duplicar</h3>
+          <p>Si la referencia ya existe, se actualiza el mismo registro en lugar de crear otro.</p>
+        </div></li>
+        <li><div class="architecture-step">
+          <h3 data-architecture-reveal>Validar el cambio de estado</h3>
+          <p>Se comprueba que la transición está permitida. Solo al pasar a Entrevista se encola el aviso.</p>
+        </div></li>
+        <li><div class="architecture-step">
+          <h3 data-architecture-reveal>Avisar al otro sistema</h3>
+          <p>El aviso se envía en segundo plano. Si la llamada falla, se hace un segundo intento.</p>
+        </div></li>
+      </ol>
 
-    <h3 class="architecture-extra-title">Otras piezas del caso</h3>
-    <dl class="architecture-extra">
-      <div><dt>Consulta de estado</dt><dd>La ficha muestra el estado actual y las transiciones disponibles.</dd></div>
-      <div><dt>Retención</dt><dd>Un proceso periódico anonimiza candidaturas descartadas según el plazo definido.</dd></div>
-    </dl>
-    <p class="architecture-detail"><a href="../assets/diagrama-candidaturas.svg">Ver el diagrama técnico completo (SVG)</a> <span>Clases, objetos y dependencias de la versión auditada el 29/10/2026.</span></p>
+      <details class="architecture-more">
+        <summary>Otras piezas: consulta de estado y retención</summary>
+        <dl class="architecture-extra">
+          <div><dt>Consulta de estado</dt><dd>La ficha muestra el estado actual y las transiciones disponibles.</dd></div>
+          <div><dt>Retención</dt><dd>Un proceso periódico anonimiza candidaturas descartadas según el plazo definido.</dd></div>
+        </dl>
+      </details>
+      <p class="architecture-detail"><a href="../assets/diagrama-candidaturas.svg">Ver el diagrama técnico completo (SVG)</a> <span>Clases, objetos y dependencias de la versión auditada el 29/10/2026.</span></p>
+    </div>
   </section>
 
   <h2>Decisiones y alternativas descartadas</h2>

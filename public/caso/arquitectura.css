@@ -49,7 +49,22 @@
   font-size: .975rem;
   line-height: 1.5;
 }
-.architecture-extra-title { font-size: 1.125rem; }
+.architecture-more {
+  margin-block: 0 1rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+.architecture-more summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.architecture-more summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.architecture-content { min-width: 0; }
 .architecture-extra {
   display: grid;
   gap: .85rem 1.4rem;
@@ -74,18 +89,30 @@
 @media (min-width: 700px) {
   .architecture-extra { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (min-width: 960px) {
-  .caso .architecture-flow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .caso .architecture-flow > li { grid-template-columns: 1fr; gap: .65rem; }
-  .caso .architecture-flow > li::before { width: 2rem; }
-  .architecture-flow > li:not(:last-child)::after {
-    bottom: auto;
-    top: 2rem;
-    left: 100%;
-    width: var(--flow-gap);
-    height: 0;
-    border-inline-start: 0;
-    border-block-start: 2px solid var(--accent);
+/* Pinned: only within this section, on a desktop-sized viewport. */
+@media (min-width: 960px) and (min-height: 36rem) and (prefers-reduced-motion: no-preference) {
+  .architecture {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: clamp(1.5rem, 5vw, 4rem);
+    margin-block-start: 3.5rem;
   }
-  .caso .architecture-step h3 { margin-top: 0; }
+  .architecture-heading {
+    position: sticky;
+    inset-block-start: 1.5rem;
+    align-self: start;
+  }
+  .caso .architecture-heading h2 { margin-block-start: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .caso .architecture-step .architecture-reveal {
+    animation: architecture-reveal .32s var(--ease) both;
+  }
+  @keyframes architecture-reveal {
+    from { opacity: .84; transform: translateY(5px); }
+    to { opacity: 1; transform: none; }
+  }
+  .architecture-more[open] .architecture-extra {
+    animation: architecture-reveal .24s var(--ease) both;
+  }
 }
