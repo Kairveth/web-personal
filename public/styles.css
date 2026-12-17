@@ -398,6 +398,97 @@ h3 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.02em; }
   .hero-actions .btn { padding-inline: 12px; }
 }
 
+/* Superficies compartidas: profundidad por separación y luz, no por animación. */
+:root { --surface-shadow: 0 14px 30px -24px rgb(26 49 37 / .38); }
+:root[data-theme="dark"] { --surface-shadow: 0 14px 30px -24px rgb(0 0 0 / .8); }
+
+.hero-photo {
+  box-shadow: 0 0 0 3px var(--surface), 0 0 0 4px var(--rule), var(--surface-shadow);
+}
+
+:where(.service-card, .journey-card) {
+  box-shadow: var(--surface-shadow);
+}
+#servicios .svc[open] {
+  box-shadow: var(--surface-shadow);
+}
+#metodo .step::before {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  background: var(--paper-tint);
+  color: var(--accent);
+  border: 1px solid var(--rule);
+  border-radius: .7rem;
+  align-self: start;
+  font-size: 1rem;
+}
+#metodo .step-out {
+  background: var(--paper-tint);
+  padding: .6rem .8rem;
+  border-inline-start: 2px solid var(--accent);
+  border-radius: 0 .5rem .5rem 0;
+}
+#portfolio .projects { gap: .85rem; }
+#portfolio .project:not([hidden]) {
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--rule);
+  border-radius: .9rem;
+  background: var(--surface);
+  box-shadow: var(--surface-shadow);
+  min-width: 0;
+}
+#portfolio .project > * { min-width: 0; }
+#portfolio .project .stack { overflow-wrap: anywhere; }
+#portfolio .project .project-state {
+  justify-self: start;
+  align-self: start;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: .15rem .65rem;
+}
+#contacto {
+  background: radial-gradient(ellipse at 92% 10%, var(--surface), transparent 60%), var(--paper);
+}
+#contacto .contact-chooser a { box-shadow: var(--surface-shadow); }
+
+/* Páginas interiores: una entrada editorial y superficies para las acciones. */
+.caso > .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+.caso > .eyebrow::before {
+  content: "";
+  flex: 0 0 1.15rem;
+  border-top: 2px solid var(--accent);
+}
+.caso > .service-page-cta,
+.caso #seleccion {
+  border: 1px solid var(--rule);
+  border-radius: .9rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: var(--surface);
+  box-shadow: var(--surface-shadow);
+}
+.caso > .service-page-cta > h2:first-child,
+.caso #seleccion > h2:first-child { margin-block-start: 0; }
+.caso .service-page-facts li { box-shadow: var(--surface-shadow); }
+.resource-guide :is(pre, .guide-example) { box-shadow: var(--surface-shadow); }
+.caso .demo-video video { box-shadow: var(--surface-shadow); }
+
+@media (min-width: 860px) {
+  #portfolio .project:not([hidden]) {
+    grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
+    gap: .75rem clamp(1rem, 3vw, 2.5rem);
+  }
+}
+@media (prefers-contrast: more), (forced-colors: active) {
+  :root, :root[data-theme="dark"] { --surface-shadow: none; }
+  #contacto { background: var(--paper); }
+  .hero-photo { box-shadow: none; border: 1px solid var(--rule); }
+}
+
 /* Movimiento editorial discreto: solo al entrar y al interactuar; sin JS adicional. */
 @keyframes soft-entrance {
   from { opacity: 0; transform: translateY(8px); }
