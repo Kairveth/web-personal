@@ -82,6 +82,16 @@ main:focus { outline: none; }
 .top { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--rule); }
 .top-inner { display: flex; align-items: center; gap: 12px; height: 64px; position: relative; scroll-target-group: auto; }
 .brand { margin-right: auto; }
+.mobile-contact { display: none; }
+@media (max-width: 859px) {
+  .top-inner { gap: 6px; padding-inline: 12px; }
+  .mobile-contact {
+    display: inline-flex; align-items: center; min-height: 44px; flex: none;
+    padding-inline: 8px; border-radius: 6px; background: var(--accent);
+    color: var(--on-accent); font: 500 .875rem var(--display); text-decoration: none;
+  }
+  .mobile-contact:hover { color: var(--on-accent); background: var(--ink-soft); }
+}
 .theme-toggle { display: inline-grid; place-items: center; flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid var(--rule); border-radius: 8px; background: none; color: var(--ink); cursor: pointer; transition: border-color .2s ease; }
 .theme-toggle:hover { border-color: var(--ink); }
 .theme-toggle svg { width: 18px; height: 18px; }

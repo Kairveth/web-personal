@@ -12,3 +12,5 @@
 | Agentes | [AGENTS.md](../AGENTS.md) |
 
 Cuando una decisión cambie, actualiza el archivo que la define. Esta tabla orienta; no sustituye al código ni confirma configuraciones que solo se ven en Cloudflare.
+
+[Revisión de los 20 puntos de preparación web](REVISION-WEB.md).
