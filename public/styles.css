@@ -61,7 +61,21 @@
 .invert { --paper: #182b23; --surface: #20372d; --ink: #f4f7ed; --ink-soft: #d3ddd3; --graphite: #bacbc0; --rule: #435b4c; --accent: #d9eacd; --on-accent: #182b23; background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .invert { --paper: #13231b; --surface: #1c3025; --rule: #435b4c; }
 
-@view-transition { navigation: auto; }
+@view-transition {
+  navigation: auto;
+  types: editorial-navigation;
+}
+
+/* Fundido al cambiar de página, no al filtrar o cambiar de tema. */
+@media (prefers-reduced-motion: no-preference) {
+  :root:active-view-transition-type(editorial-navigation)::view-transition-group(root) {
+    animation-duration: 220ms;
+  }
+  :root:active-view-transition-type(editorial-navigation)::view-transition-old(root),
+  :root:active-view-transition-type(editorial-navigation)::view-transition-new(root) {
+    animation-timing-function: var(--ease);
+  }
+}
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
